@@ -52,7 +52,7 @@ export default function Home() {
     
     try {
       // Dynamic IP so it works on your phone over Wi-Fi
-      const backendUrl = `http://${window.location.hostname}:8000/api/scan`;
+      const backendUrl = `https://vanguard-drp.onrender.com/api/scan`;
       const response = await fetch(backendUrl, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
