@@ -1,0 +1,10 @@
+# Python Backend
+backend/__pycache__/
+backend/venv/
+backend/env/
+
+# Database
+backend/vanguard_cache.db
+
+# OS Files
+.DS_Store
